@@ -1,5 +1,7 @@
 # TaskFlow
 
+[![Maintainability](https://qlty.sh/gh/razrabot4iktop/projects/taskflow/maintainability.svg)](https://qlty.sh/gh/razrabot4iktop/projects/taskflow)
+
 **TaskFlow** is a simple task management application built with Vue 3. It helps users organize daily tasks, track their progress and manage completed tasks.
 
 ## Demo
